@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey"
+    android:orientation="vertical">
+
+    <!-- ✅ Fragment container MUST take remaining space -->
+    <FrameLayout
+        android:id="@+id/Displays"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- ✅ Bottom Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:background="@drawable/bottm_bar"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="12dp"
+        android:paddingTop="8dp">
+
+        <ImageButton
+            android:id="@+id/ic_HomeFragment"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:padding="12dp"
+            android:layout_marginEnd="28dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/home" />
+
+        <ImageButton
+            android:id="@+id/ic_seacrchFrament"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:padding="12dp"
+            android:layout_marginHorizontal="20dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/search" />
+
+        <ImageButton
+            android:id="@+id/ic_libraryFragment"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:padding="12dp"
+            android:layout_marginStart="28dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/library" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+  <!-- Background circle -->
+  <path
+      android:fillColor="#272A2E"
+      android:pathData="M48,2A46,46 0 1,1 47.9,2Z"/>
+
+  <!-- Play button (bigger) -->
+  <path
+      android:fillColor="#7B2BEA"
+      android:pathData="M32,24 L72,48 L32,72 Z"/>
+
+  <!-- Sound wave lines (expanded outward) -->
+  <path
+      android:strokeColor="#FFFFFF"
+      android:strokeWidth="3"
+      android:strokeLineCap="round"
+      android:pathData="M74,30 Q84,48 74,66"/>
+
+  <path
+      android:strokeColor="#FFFFFF"
+      android:strokeWidth="3"
+      android:strokeLineCap="round"
+      android:pathData="M80,24 Q92,48 80,72"/>
+
+</vector>
